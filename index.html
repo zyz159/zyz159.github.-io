@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>张怡壮 - 个人技术主页</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', Roboto, 'Microsoft YaHei', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0a192f;
+      color: #ccd6f6;
+      min-height: 100vh;
+      padding: 60px 20px;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 0 auto;
+    }
+
+    .header {
+      text-align: center;
+      margin-bottom: 50px;
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .avatar {
+      width: 130px;
+      height: 130px;
+      background: linear-gradient(135deg, #64ffda, #00a8cc);
+      border-radius: 50%;
+      margin: 0 auto 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 48px;
+      font-weight: bold;
+      color: #0a192f;
+      box-shadow: 0 0 20px rgba(100, 255, 218, 0.3);
+    }
+
+    h1 {
+      font-size: 40px;
+      color: #e6f1ff;
+      margin-bottom: 10px;
+    }
+
+    .title {
+      font-size: 19px;
+      color: #8892b0;
+      margin-bottom: 20px;
+    }
+
+    .github-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 20px;
+      background: #112240;
+      color: #64ffda;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      border: 1px solid #64ffda;
+    }
+
+    .github-link:hover {
+      background: #64ffda;
+      color: #0a192f;
+      transform: translateY(-3px);
+    }
+
+    .card {
+      background: #112240;
+      border-radius: 14px;
+      padding: 32px;
+      margin-bottom: 26px;
+      box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+      transition: 0.3s;
+      animation: fadeInUp 0.8s ease-out backwards;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 30px rgba(100, 255, 218, 0.1);
+    }
+
+    .card h2 {
+      color: #64ffda;
+      font-size: 24px;
+      margin-bottom: 18px;
+      border-left: 5px solid #64ffda;
+      padding-left: 14px;
+    }
+
+    .info-item {
+      font-size: 18px;
+      line-height: 1.9;
+      margin-bottom: 10px;
+    }
+
+    .info-item strong {
+      color: #e6f1ff;
+    }
+
+    .tag-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .skill-tag {
+      background: rgba(100, 255, 218, 0.1);
+      color: #64ffda;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 16px;
+      border: 1px solid rgba(100, 255, 218, 0.3);
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 70px;
+      color: #8892b0;
+      font-size: 15px;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="avatar">张</div>
+      <h1>张怡壮</h1>
+      <div class="title">计算机科学与技术 | 多模态与具身智能学习者</div>
+      <a href="https://github.com/zhangyizhuang" target="_blank" class="github-link">
+        <span>🔗</span> GitHub 主页
+      </a>
+    </div>
+
+    <div class="card">
+      <h2>👨‍🎓 基本信息</h2>
+      <div class="info-item"><strong>姓名：</strong>张怡壮</div>
+      <div class="info-item"><strong>专业：</strong>计算机科学与技术</div>
+      <div class="info-item"><strong>学习方向：</strong>多模态大模型、具身智能实战</div>
+    </div>
+
+    <div class="card">
+      <h2>💻 技术技能</h2>
+      <div class="tag-group">
+        <span class="skill-tag">C 语言</span>
+        <span class="skill-tag">算法基础</span>
+        <span class="skill-tag">多模态学习</span>
+        <span class="skill-tag">具身智能</span>
+        <span class="skill-tag">GitHub</span>
+        <span class="skill-tag">HTML</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📌 学习状态</h2>
+      <div class="info-item">
+        专注于人工智能前沿方向，持续学习多模态与具身智能技术，提升算法能力与工程实践水平，不断探索AI技术落地应用。
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>🎯 兴趣爱好</h2>
+      <div class="tag-group">
+        <span class="skill-tag">🏀 打篮球</span>
+        <span class="skill-tag">🎬 看动漫</span>
+        <span class="skill-tag">📖 看小说</span>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>📞 个人链接</h2>
+      <div class="info-item">
+        <strong>GitHub 仓库：</strong><br>
+        <a href="https://github.com/zhangyizhuang/zhangyizhuang.github.io" target="_blank" style="color:#64ffda;">
+           https://github.com/zhangyizhuang/zhangyizhuang.github.io
+         </a>
+       </div>
+       <div class="info-item" style="margin-top:12px;">
+         <strong>个人主页：</strong><br>
+         <a href="https://zhangyizhuang.github.io" target="_blank" style="color:#64ffda;">
+           https://zhangyizhuang.github.io
+         </a>
+       </div>
+     </div>
+     <div class="footer">
+       © 2026 张怡壮 | 个人技术主页
+     </div>
+   </div>
+</body>
+ </html>
